@@ -1,0 +1,31 @@
+name: super_calculator
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  math_expressions: ^2.5.0 # المكتبة اللي بتعمل الحسابات
+
+  material_ui: ^1.13.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1 # المكتبة اللي بتغير الأيقونة
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/logo.png" # لازم تكون حاطط الصورة في الفولدر ده
+
+flutter: 
+  uses-material-design: true
+  # السطور اللي تحت دي عشان البرنامج يشوف الفولدر اللي فيه الصورة
+  
